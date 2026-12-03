@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Neon Rush — Night Highway Racer</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:100%; height:100%; background:#05010f; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center;
+         font-family:"Courier New", monospace; -webkit-user-select:none; user-select:none;
+         touch-action:none; }
+  #wrap { position:relative; width:min(100vw, 66.67vh); aspect-ratio:2/3; }
+  canvas { display:block; width:100%; height:100%; background:#070218;
+           box-shadow:0 0 60px rgba(255,0,128,.35), 0 0 120px rgba(0,229,255,.15); }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="480" height="720"></canvas></div>
+<p id="status" hidden>Neon Rush — 3-lap night highway racer. Steer with arrow keys or A/D, speed with W/S, pause with P.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
